@@ -22,10 +22,9 @@ tree オブジェクトには blob が1行だけ並んでいる。
 
 ## A4
 
-git log --oneline | tail -1
+ ### git log --oneline | tail -1
 c5269ce Initial commit
-
--- git checkout  c5269ce
+### git checkout  c5269ce
 Note: switching to 'c5269ce'.
 
 You are in 'detached HEAD' state. You can look around, make experimental
