@@ -89,6 +89,35 @@ ae3bee0 feat: add omelette recipe
 d20e57c feat: add miso soup recipe
 6e77d03 feat: add curry recipe
 
+# PartC
+### cat recipes.txt
+<<<<<<< HEAD
+1. Curry: rice + roux(MILD)
+=======
+1. Curry: rice + roux(EXTRA SPICY)
+>>>>>>> spicy-version
+2. Miso soup: dashi + miso
+3. Omelette: eggs + butter
+Extra garlic in curry
+More salt
+Actually less salt
+Perfect seasoning
+
+### git log --oneline --graph -6
+*   960c273 (HEAD -> kitchen/koyayamauchi245737h) Merge branch 'spicy-version' into kitchen/koyayamauchi245737h
+|\  
+| * e13e607 (spicy-version) feat:spicy
+* | c1695d8 feat: make curry MILD
+|/  
+* 5718ce8 feat: improve curry recipe
+* ae3bee0 feat: add omelette recipe
+* d20e57c feat: add miso soup recipe
+
+# PartD
+4f98abb (HEAD -> dessert) feat: add chocolate cake recipe
+5c42d3f (HEAD -> kitchen/koyayamauchi245737h) feat: add chocolate cake recipe
+cherry-pick は元のコミットを新しい親の上にコピーして作り直すため、親コミットが異なりSHAが変わる。
+
 
 
 
